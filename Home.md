@@ -1,21 +1,17 @@
-#labels doc
-
-= DRAFT =
-
-
+# DRAFT 
 
 The simplest way to use Vallo is by calling the static method *isValid*.
 
 Let's test if a string is an integer.
 
-{{{
-bsh % Vallo.isValid("5", "age:int;");
-<true>
-}}}
 
-"5" is the string we are testing
+````bsh % Vallo.isValid("5", "age:int;");````
+````<true>````
 
-"age:int;" is a rule definition. Notice that it ends with a semi-colon. 
+
+5 is the string we are testing
+
+*"age:int;"* is a rule definition. Notice that it ends with a semi-colon. 
 
 Rule definitions are made up of little rule descriptors separated by semi-colons. The first rule is special and I like to call it the *primary descriptor*. You can call it anything you want. 
 
